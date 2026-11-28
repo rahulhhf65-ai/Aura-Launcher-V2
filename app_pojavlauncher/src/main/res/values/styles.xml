@@ -4,7 +4,9 @@
     <style name="AppTheme" parent="@style/Theme.AppCompat.NoActionBar">
         <string name="app_name" translatable="false">Aura Launcher</string>
         <string name="app_short_name" translatable="false">Aura Launcher</string>
-        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@color/background_status_bar</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="colorAccent">@color/minebutton_color</item>
         <item name="android:colorAccent">@color/minebutton_color</item>
