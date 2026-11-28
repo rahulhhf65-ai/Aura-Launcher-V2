@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Aura Launcher V2</string>
-    <string name="app_short_name" translatable="false">Aura Launcher V2</string>
+    <!-- Aura branding is maintained in strings.xml and build.gradle -->
 </resources>
