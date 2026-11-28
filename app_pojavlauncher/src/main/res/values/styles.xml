@@ -2,6 +2,8 @@
 <resources>
     <!-- Light or not? -->
     <style name="AppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <string name="app_name" translatable="false">Aura Launcher</string>
+        <string name="app_short_name" translatable="false">Aura Launcher</string>
         <item name="windowNoTitle">true</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="colorAccent">@color/minebutton_color</item>
